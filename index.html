@@ -3,153 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inês Serrão · Portfolio Manager</title>
-<meta name="description" content="Inês Serrão — Portfolio Programs Manager na Unicorn Factory Lisboa. Trabalho com founders para levar startups do zero ao go-to-market e da tração à escala.">
-<meta property="og:title" content="Inês Serrão · Portfolio Manager">
-<meta property="og:description" content="Transformar ambição em tração. +500 founders, +260 startups, Unicorn Factory Lisboa.">
+<title>Inês Serrão · Go-to-market para startups e scaleups</title>
+<meta name="description" content="Inês Serrão ajuda startups e scaleups a desenhar e executar o seu go-to-market. Ex-Portfolio Programs Manager na Unicorn Factory Lisboa, +500 founders acompanhados, ex-KPMG.">
+<meta property="og:title" content="Inês Serrão · Go-to-market para startups e scaleups">
+<meta property="og:description" content="Transformar ambição em tração. +500 founders, +260 startups, ex-Unicorn Factory Lisboa e KPMG.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://www.inesserrao.com/">
+<meta property="og:image" content="https://www.inesserrao.com/img/red-headshot.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f6f1ea">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231f2a24'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' fill='%23f6f1ea'>IS</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231c2740'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='30' fill='%23f6f1ea'>IS</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-navy-chair.jpg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="nav">
-  <a href="#top" class="mark" aria-label="Início">IS</a>
+  <a href="#top" class="mark" aria-label="Início">Inês Serrão</a>
   <nav>
-    <a href="#sobre" data-i18n="nav.about">Sobre</a>
+    <a href="#servicos" data-i18n="nav.services">Como ajudo</a>
+    <a href="#provas" data-i18n="nav.proof">Resultados</a>
     <a href="#percurso" data-i18n="nav.path">Percurso</a>
-    <a href="#formacao" data-i18n="nav.edu">Formação</a>
-    <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+    <a href="#contacto" class="nav-cta" data-i18n="nav.contact">Falar comigo</a>
   </nav>
   <button class="lang" id="lang" aria-label="Mudar idioma">EN</button>
 </header>
 
 <main id="top">
 
-  <section class="hero">
-    <p class="eyebrow" data-i18n="hero.eyebrow">Portfolio Programs Manager · Unicorn Factory Lisboa</p>
-    <h1>Inês Serrão</h1>
-    <p class="lead" data-i18n="hero.lead">A minha <em>unfair advantage</em> é transformar ambição em tração.</p>
-    <div class="cta">
-      <a class="btn" href="https://www.linkedin.com/in/ines-serrao/" target="_blank" rel="noopener" data-i18n="hero.cta">Falar comigo no LinkedIn</a>
-      <a class="btn ghost" href="#percurso" data-i18n="hero.cta2">Ver percurso</a>
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Go-to-market · Startups &amp; Scaleups</p>
+      <h1 data-i18n="hero.title">Transformo ambição em <em>tração</em>.</h1>
+      <p class="lead" data-i18n="hero.lead">Ajudo founders a levar o produto do zero ao mercado — e da tração inicial à escala. Com a estrutura de quem vem da consultoria e o ritmo de quem trabalha como founder.</p>
+      <div class="cta">
+        <a class="btn" href="#contacto" data-i18n="hero.cta">Falar sobre o teu GTM</a>
+        <a class="btn ghost" href="#servicos" data-i18n="hero.cta2">Como posso ajudar</a>
+      </div>
+      <p class="creds" data-i18n="hero.creds">Ex-Unicorn Factory Lisboa · Ex-KPMG · MSc Católica Lisbon</p>
+    </div>
+    <figure class="hero-photo">
+      <img src="img/hero-navy-chair.jpg" alt="Inês Serrão" width="1066" height="1600">
+    </figure>
+  </section>
+
+  <section class="stats wrap" aria-label="Números">
+    <p class="stats-label" data-i18n="stat.label">O portfolio que geri na Unicorn Factory Lisboa</p>
+    <div class="stats-grid">
+      <div><strong>+500</strong><span data-i18n="stat.founders">founders acompanhados</span></div>
+      <div><strong>+260</strong><span data-i18n="stat.startups">startups, de Pre-Seed a Series A</span></div>
+      <div><strong>€440M</strong><span data-i18n="stat.raised">captados (2023–25)</span></div>
+      <div><strong>€249M</strong><span data-i18n="stat.revenue">de receita (2025)</span></div>
+      <div><strong>6+</strong><span data-i18n="stat.eco">ecossistemas internacionais</span></div>
     </div>
   </section>
 
-  <section class="stats" aria-label="Portfolio em números">
-    <div><strong>+500</strong><span data-i18n="stat.founders">founders acompanhados</span></div>
-    <div><strong>+260</strong><span data-i18n="stat.startups">startups no portfolio</span></div>
-    <div><strong>€440M</strong><span data-i18n="stat.raised">captados pelo portfolio (2023–25)</span></div>
-    <div><strong>€249M</strong><span data-i18n="stat.revenue">receita do portfolio (2025)</span></div>
-    <div><strong>2.480</strong><span data-i18n="stat.people">colaboradores no portfolio</span></div>
-  </section>
-
-  <section id="sobre" class="block">
-    <h2 data-i18n="about.title">Sobre</h2>
-    <div class="prose">
-      <p data-i18n="about.p1">Trabalho lado a lado com founders para levar empresas do zero ao go-to-market, e da tração inicial à escala — combinando uma mentalidade estruturada, vinda da consultoria, com um <em>founder-like approach</em>: hands-on, direto e totalmente focado em resultados.</p>
-      <p data-i18n="about.p2">Na Unicorn Factory Lisboa (top 10 europeu pelo Financial Times em 2024) ajudei a escalar um portfolio de mais de 260 startups, apoiando validação, go-to-market e crescimento, enquanto construía os sistemas que permitem fazê-lo com escala.</p>
-      <p data-i18n="about.p3">O meu foco é simples: afinar go-to-market, desafiar pressupostos e ajudar equipas ambiciosas a evoluir mais rápido.</p>
+  <section id="servicos" class="services wrap">
+    <div class="section-head">
+      <h2 data-i18n="svc.title">Como ajudo</h2>
+      <p data-i18n="svc.intro">Para startups que precisam de encontrar o caminho para o mercado, e scaleups que precisam de o repetir noutros mercados.</p>
     </div>
-    <ul class="tags">
-      <li>Go-to-market</li><li>Portfolio intelligence</li><li>Startup scaling</li><li>Program design</li><li>Team management</li><li>Management consulting</li><li>Business strategy</li>
-    </ul>
+    <div class="cards">
+      <article class="card">
+        <span class="num">01</span>
+        <h3 data-i18n="svc.1.t">Diagnóstico GTM</h3>
+        <p data-i18n="svc.1.p">Onde está a empresa e o que trava o crescimento. Um diagnóstico estruturado por dimensões — produto, cliente, canais, equipa, capital — que diz o que atacar primeiro.</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <h3 data-i18n="svc.2.t">Estratégia go-to-market</h3>
+        <p data-i18n="svc.2.p">ICP, proposta de valor, posicionamento, canais e prioridades. Desafiar pressupostos antes de gastar tempo e capital no mercado errado.</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <h3 data-i18n="svc.3.t">Execução lado a lado</h3>
+        <p data-i18n="svc.3.p">Hands-on com a equipa: lançamentos, parcerias, introduções certas e entrada em novos mercados — até haver tração que se repete.</p>
+      </article>
+    </div>
   </section>
 
-  <section id="percurso" class="block">
+  <section class="about wrap">
+    <figure class="about-photo">
+      <img src="img/green-portrait.jpg" alt="Inês Serrão" loading="lazy" width="1066" height="1600">
+    </figure>
+    <div class="about-text">
+      <h2 data-i18n="about.title">Porquê eu</h2>
+      <p data-i18n="about.p1">Nos últimos anos estive do lado de dentro de centenas de startups. Na Unicorn Factory Lisboa (top 10 europeu pelo Financial Times em 2024) fui responsável por um portfolio de mais de 260 empresas e ajudei a passá-lo de um único programa de incubação para uma estrutura com Incubation, Scaling Up e Growth Memberships.</p>
+      <p data-i18n="about.p2">Antes disso, na KPMG, aprendi a estruturar problemas difíceis. Hoje junto as duas coisas: rigor de consultora, mentalidade de founder — direta, prática e focada em resultados.</p>
+      <p data-i18n="about.p3">O meu foco é simples: afinar o go-to-market, desafiar pressupostos e ajudar equipas ambiciosas a evoluir mais rápido.</p>
+    </div>
+  </section>
+
+  <section id="provas" class="field">
+    <div class="wrap section-head">
+      <h2 data-i18n="field.title">No terreno</h2>
+      <p data-i18n="field.intro">Palcos, programas e ecossistemas — de Lisboa ao Rio de Janeiro e Vancouver.</p>
+    </div>
+    <div class="gallery">
+      <img src="img/event-stage-white.jpg" alt="Inês em palco num evento da Unicorn Factory Lisboa" loading="lazy">
+      <img src="img/event-stage-execution.jpg" alt="Inês a apresentar numa sessão para founders" loading="lazy">
+      <img src="img/event-presenting.jpg" alt="Inês a apresentar a um batch de startups" loading="lazy">
+      <img src="img/event-websummit-vancouver.jpg" alt="Inês no Web Summit Vancouver" loading="lazy">
+      <img src="img/event-lisboa-booth.jpg" alt="Inês a representar a Unicorn Factory Lisboa no Rio de Janeiro" loading="lazy">
+    </div>
+  </section>
+
+  <section class="quote wrap">
+    <blockquote>
+      <p data-i18n="quote.p">“Num espaço onde muitos se focam na visibilidade, a Inês foca-se na execução. E é exatamente disso que os founders precisam.”</p>
+      <footer><strong>Gonçalo Gil</strong> · <span data-i18n="quote.who">Co-Founder &amp; CEO, ROOTKey</span></footer>
+    </blockquote>
+  </section>
+
+  <section id="percurso" class="block wrap">
     <h2 data-i18n="path.title">Percurso</h2>
-
-    <article class="role featured">
-      <div class="when">2024 — <span data-i18n="now">hoje</span></div>
-      <div>
-        <h3>Unicorn Factory Lisboa</h3>
-        <div class="steps">
-          <div class="step">
-            <h4>Portfolio Programs Manager <span>fev 2026 — <span data-i18n="now">hoje</span></span></h4>
-            <p data-i18n="ufl.1">Lidera a expansão dos programas de portfolio de um único track de incubação para uma estrutura multi-programa (Incubation + Scaling Up), incluindo o lançamento do Growth Memberships. Responsável pela portfolio intelligence e pela priorização entre programas.</p>
-          </div>
-          <div class="step">
-            <h4>Incubation Portfolio Manager <span>jan 2025 — jan 2026</span></h4>
-            <p data-i18n="ufl.2">Ownership total de um portfolio de 260+ startups com um modelo de apoio redesenhado. Liderou equipa e iniciativas transversais (eventos, parcerias, introduções), guiou 500+ founders e representou a organização em 6+ ecossistemas internacionais — Brasil, Finlândia, EAU, Canadá.</p>
-          </div>
-          <div class="step">
-            <h4>Portfolio Associate <span>fev 2024 — jan 2025</span></h4>
-            <p data-i18n="ufl.3">Identificou lacunas no modelo de incubação e co-desenhou uma abordagem de portfolio orientada para o crescimento, com um framework de diagnóstico em 9 dimensões (Pre-Seed a Series A). Customer success de 200+ startups.</p>
+    <div>
+      <article class="role featured">
+        <div class="when">2024 — 2026</div>
+        <div>
+          <h3>Unicorn Factory Lisboa</h3>
+          <div class="steps">
+            <div class="step">
+              <h4>Portfolio Programs Manager</h4>
+              <p data-i18n="ufl.1">Expansão de um track de incubação para uma estrutura multi-programa (Incubation + Scaling Up) e lançamento do Growth Memberships. Portfolio intelligence e priorização entre programas.</p>
+            </div>
+            <div class="step">
+              <h4>Incubation Portfolio Manager</h4>
+              <p data-i18n="ufl.2">Ownership de 260+ startups, liderança de equipa, 500+ founders guiados e representação em 6+ ecossistemas — Brasil, Finlândia, EAU, Canadá.</p>
+            </div>
+            <div class="step">
+              <h4>Portfolio Associate</h4>
+              <p data-i18n="ufl.3">Co-desenhou o novo modelo de portfolio com um framework de diagnóstico em 9 dimensões (Pre-Seed a Series A). Customer success de 200+ startups.</p>
+            </div>
           </div>
         </div>
-      </div>
-    </article>
-
-    <article class="role">
-      <div class="when">2022 — 2024</div>
-      <div>
-        <h3>KPMG Portugal <span class="title">Management Advisor</span></h3>
-        <p data-i18n="kpmg">Digitalização de processos e relatórios europeus no Setor Público; projetos de estratégia em sustentabilidade e expansão nas indústrias automóvel e de energia.</p>
-      </div>
-    </article>
-
-    <article class="role">
-      <div class="when">2022</div>
-      <div>
-        <h3>Demium <span class="title">Startup Incubation Intern</span></h3>
-        <p data-i18n="demium">Apoio ao Head of Incubation em sessões com founders (ideação e early-stage) e na preparação de documentos de investimento; pré-seleção de startups para um programa de aceleração.</p>
-      </div>
-    </article>
-
-    <article class="role">
-      <div class="when">2022</div>
-      <div>
-        <h3>180 Degrees Consulting <span class="title">Consultant</span></h3>
-        <p data-i18n="180">Plano de entrada no mercado português para uma ONG.</p>
-      </div>
-    </article>
-
-    <details class="earlier">
-      <summary data-i18n="path.earlier">Primeiros passos (2019 — 2021)</summary>
-      <ul>
-        <li><strong>Junior Enterprises World Conference</strong> — Partnerships Representative <span data-i18n="jewc">· equipa organizadora da conferência 2021 para 250 empreendedores; parceiros e sponsors.</span></li>
-        <li><strong>Tranquilidade</strong> — Transformation &amp; Organization Intern <span data-i18n="tranq">· benchmark e modelo organizacional para uma equipa de 7.</span></li>
-        <li><strong>ISCTE Junior Consulting</strong> — Human Resources Consultant <span data-i18n="ijc">· sistema de avaliação de 60 membros, recrutamento e planos de carreira.</span></li>
-        <li><strong>NEG ISCTE-IUL</strong> — Pedagogical Department <span data-i18n="neg">· liderou equipa de 4 no Guia de Mestrados; eventos como “Meet the Founder”.</span></li>
-      </ul>
-    </details>
-  </section>
-
-  <section id="formacao" class="block">
-    <h2 data-i18n="edu.title">Formação</h2>
-    <div class="edu">
-      <div class="card">
-        <div class="when">2021 — 2023</div>
-        <h3>Católica Lisbon School of Business &amp; Economics</h3>
-        <p data-i18n="edu.cat">MSc Management — Strategy, Entrepreneurship &amp; Impact · 18/20</p>
-        <p class="thesis" data-i18n="edu.thesis">Tese: “From Idea to Funding: Accelerators as Catalysts for Equity Investments in Start-ups” · 19/20</p>
-      </div>
-      <div class="card">
-        <div class="when">2018 — 2021</div>
-        <h3>ISCTE Business School</h3>
-        <p data-i18n="edu.iscte">Licenciatura em Gestão · 16/20</p>
-      </div>
-      <div class="card">
-        <div class="when">2020</div>
-        <h3>Czech University of Life Sciences Prague</h3>
-        <p data-i18n="edu.prague">Programa Erasmus+ · Management</p>
-      </div>
+      </article>
+      <article class="role">
+        <div class="when">2022 — 2024</div>
+        <div>
+          <h3>KPMG Portugal <span class="title">Management Advisor</span></h3>
+          <p data-i18n="kpmg">Digitalização de processos no Setor Público e projetos de estratégia em sustentabilidade e expansão nas indústrias automóvel e de energia.</p>
+        </div>
+      </article>
+      <article class="role">
+        <div class="when">2022</div>
+        <div>
+          <h3>Demium · 180 Degrees Consulting</h3>
+          <p data-i18n="early">Incubação early-stage, documentos de investimento e um plano de entrada no mercado português para uma ONG.</p>
+        </div>
+      </article>
+      <article class="role">
+        <div class="when" data-i18n="edu.when">Formação</div>
+        <div>
+          <h3>Católica Lisbon <span class="title" data-i18n="edu.cat">MSc Management — Strategy, Entrepreneurship &amp; Impact · 18/20</span></h3>
+          <p data-i18n="edu.thesis">Tese “From Idea to Funding: Accelerators as Catalysts for Equity Investments in Start-ups” (19/20). Licenciatura em Gestão no ISCTE e Erasmus+ em Praga.</p>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section id="contacto" class="contact">
-    <h2 data-i18n="contact.title">Vamos falar?</h2>
-    <p data-i18n="contact.p">Founders, investidores e parceiros do ecossistema — a melhor forma de me encontrar é no LinkedIn.</p>
-    <a class="btn light" href="https://www.linkedin.com/in/ines-serrao/" target="_blank" rel="noopener">linkedin.com/in/ines-serrao →</a>
+  <section id="contacto" class="contact wrap">
+    <div class="contact-inner">
+      <div>
+        <h2 data-i18n="contact.title">Vamos pôr o teu produto no mercado?</h2>
+        <p data-i18n="contact.p">Se és founder de uma startup ou scaleup e o go-to-market é o próximo passo, fala comigo.</p>
+        <a class="btn light" href="https://www.linkedin.com/in/ines-serrao/" target="_blank" rel="noopener" data-i18n="contact.cta">Enviar mensagem no LinkedIn →</a>
+      </div>
+      <img src="img/navy-stool.jpg" alt="Inês Serrão" loading="lazy">
+    </div>
   </section>
 
 </main>
 
-<footer>© <span id="y"></span> Inês Serrão · Lisboa</footer>
+<footer class="foot">© <span id="y"></span> Inês Serrão · Lisboa</footer>
 
 <script src="i18n.js"></script>
 </body>
