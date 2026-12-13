@@ -43,6 +43,8 @@ h3 { font-size: 26px; line-height: 1.2; }
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(40px, 7vw, 110px); align-items: end; padding-top: clamp(40px, 6vw, 80px); }
 .hero-text { padding-bottom: clamp(10px, 3vw, 40px); }
 h1 { font-size: clamp(54px, 7.6vw, 108px); line-height: .98; margin-bottom: 32px; letter-spacing: -.02em; }
+h1 .eyebrow { display: block; font-family: var(--sans); line-height: 1.5; letter-spacing: .18em; margin-bottom: 26px; }
+h1 > span:last-child { display: block; }
 .lead { font-size: clamp(17px, 1.5vw, 19px); color: #3d3a35; max-width: 32em; margin: 0 0 40px; }
 .cta { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; }
 .hero-photo { margin: 0; }

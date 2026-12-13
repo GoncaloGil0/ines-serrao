@@ -1,6 +1,6 @@
 const EN = {
   "nav.who": "Who it's for", "nav.how": "Approach", "nav.about": "About", "nav.contact": "Contact",
-  "hero.eyebrow": "Go-to-market · Startups and scaleups",
+  "hero.eyebrow": "Go-to-market advisor · Startups and scaleups",
   "hero.title": "Turning ambition into <em>traction</em>.",
   "hero.lead": "I advise founders on designing and executing their go-to-market: who to sell to, how to reach them and where to start. With a consultant's rigour and the closeness of someone who has worked alongside hundreds of startups.",
   "hero.cta": "Start a conversation", "hero.cta2": "See the approach",
@@ -47,7 +47,7 @@ const EN = {
 const nodes = [...document.querySelectorAll("[data-i18n]")];
 const PT = Object.fromEntries(nodes.map(n => [n.dataset.i18n, n.innerHTML]));
 const btn = document.getElementById("lang");
-const titles = { pt: document.title, en: "Inês Serrão · Go-to-market for startups and scaleups" };
+const titles = { pt: document.title, en: "Inês Serrão · Go-to-Market Advisor in Lisbon" };
 
 function apply(lang) {
   const dict = lang === "en" ? EN : PT;
