@@ -1,40 +1,45 @@
 const EN = {
-  "nav.services": "How I help", "nav.proof": "Track record", "nav.path": "Experience", "nav.contact": "Let's talk",
-  "hero.eyebrow": "Go-to-market · Startups & Scaleups",
-  "hero.title": "I turn ambition into <em>traction</em>.",
-  "hero.lead": "I help founders take their product from zero to market - and from early traction to scale. With the structure of a consultant and the pace of a founder.",
-  "hero.cta": "Talk about your GTM", "hero.cta2": "How I can help",
-  "hero.creds": "Ex-Unicorn Factory Lisboa · Ex-KPMG · MSc Católica Lisbon",
-  "stat.label": "The portfolio I managed at Unicorn Factory Lisboa",
-  "stat.founders": "founders supported", "stat.startups": "startups, Pre-Seed to Series A",
-  "stat.raised": "raised (2023-25)", "stat.revenue": "in revenue (2025)", "stat.eco": "international ecosystems",
-  "svc.title": "How I help",
-  "svc.intro": "For startups that need to find their way to market, and scaleups that need to repeat it in new markets.",
-  "svc.1.t": "GTM diagnostic",
-  "svc.1.p": "Where the company stands and what's holding growth back. A structured diagnostic across dimensions - product, customer, channels, team, capital - that tells you what to tackle first.",
-  "svc.2.t": "Go-to-market strategy",
-  "svc.2.p": "ICP, value proposition, positioning, channels and priorities. Challenging assumptions before spending time and capital in the wrong market.",
-  "svc.3.t": "Hands-on execution",
-  "svc.3.p": "Side by side with the team: launches, partnerships, the right introductions and new-market entry - until traction becomes repeatable.",
-  "about.title": "Why me",
-  "about.p1": "In recent years I've been on the inside of hundreds of startups. At Unicorn Factory Lisboa (Financial Times top 10 in Europe, 2024) I owned a portfolio of 260+ companies and helped grow it from a single incubation program into a structure with Incubation, Scaling Up and Growth Memberships.",
-  "about.p2": "Before that, at KPMG, I learned to structure hard problems. Today I bring both together: a consultant's rigour, a founder's mindset - direct, practical and focused on results.",
-  "about.p3": "My focus is simple: sharpen go-to-market, challenge assumptions and help ambitious teams move faster.",
-  "field.title": "In the field",
-  "field.intro": "Stages, programs and ecosystems - from Lisbon to Rio de Janeiro and Vancouver.",
+  "nav.who": "Who it's for", "nav.how": "How I work", "nav.about": "About", "nav.contact": "Let's talk",
+  "hero.pill": "Available for new GTM projects",
+  "hero.title": "From product to <em>traction</em>. Without guessing.",
+  "hero.lead": "I help startups and scaleups find and execute their go-to-market: who buys, how to reach them and what to do first.",
+  "hero.cta": "Book a conversation", "hero.cta2": "How I work",
+  "hero.badge": "founders supported, Pre-Seed to Series A",
+  "n.1": "startups in the portfolio I managed", "n.2": "founders supported",
+  "n.3": "support programs structured", "n.4": "international ecosystems",
+  "who.kicker": "Who it's for",
+  "who.title": "Two stages, one problem: growing without burning capital.",
+  "who.s.t": "Still finding the way to market",
+  "who.s.1": "The product exists, but sales don't repeat",
+  "who.s.2": "The ideal customer and the right message aren't clear",
+  "who.s.3": "Founders do everything and GTM keeps slipping",
+  "who.x.t": "Have traction, need to repeat it",
+  "who.x.1": "Entering a new market or segment",
+  "who.x.2": "Turning what worked into a process",
+  "who.x.3": "Too many priorities, not enough focus",
+  "how.kicker": "How I work",
+  "how.title": "First understand. Then decide. Then execute.",
+  "how.1.t": "Diagnostic",
+  "how.1.p": "A structured read of the company (product, customer, channels, team, capital), built on the 9-dimension framework I designed to assess startups from Pre-Seed to Series A.",
+  "how.1.o": "You get: where you are and what to tackle first.",
+  "how.2.t": "GTM strategy",
+  "how.2.p": "Ideal customer, value proposition, positioning and channels. Challenging assumptions before spending time and capital in the wrong market.",
+  "how.2.o": "You get: a go-to-market plan with clear priorities.",
+  "how.3.t": "Hands-on execution",
+  "how.3.p": "Side by side with the team: launches, partnerships, the right introductions and new-market entry, until traction repeats.",
+  "how.3.o": "You get: a GTM partner inside the team.",
+  "field.kicker": "In the field",
+  "field.intro": "Stages, programs and ecosystems, from Lisbon to Rio de Janeiro and Vancouver.",
+  "about.kicker": "About",
+  "about.title": "A consultant's rigour. A founder's pace.",
+  "about.p1": "I've spent recent years on the inside of hundreds of startups. At Unicorn Factory Lisboa (Financial Times top 10 in Europe, 2024) I owned a portfolio of 260+ companies and helped turn a single incubation program into a structure with Incubation, Scaling Up and Growth Memberships.",
+  "about.p2": "Before that, at KPMG, I learned to structure hard problems. Today I bring both together to help founders sharpen go-to-market, challenge assumptions and move faster.",
+  "about.edu": "Education", "about.edu.d": "MSc Strategy, Entrepreneurship & Impact",
   "quote.p": "“In a space where many focus on visibility, Inês focuses on execution. And that's exactly what founders need.”",
   "quote.who": "Co-Founder & CEO, ROOTKey",
-  "path.title": "Experience",
-  "ufl.1": "Expanded a single incubation track into a multi-program structure (Incubation + Scaling Up) and launched Growth Memberships. Portfolio intelligence and cross-program prioritization.",
-  "ufl.2": "Owned 260+ startups, led a team, guided 500+ founders and represented the organization in 6+ ecosystems - Brazil, Finland, UAE, Canada.",
-  "ufl.3": "Co-designed the new portfolio model with a 9-dimension diagnostic framework (Pre-Seed to Series A). Customer success for 200+ startups.",
-  "kpmg": "Public Sector process digitalization and strategy projects on sustainability and expansion in the automotive and energy industries.",
-  "early": "Early-stage incubation, investment documents and a market-entry plan into Portugal for an NGO.",
-  "edu.when": "Education",
-  "edu.cat": "MSc Management - Strategy, Entrepreneurship & Impact · 18/20",
-  "edu.thesis": "Thesis “From Idea to Funding: Accelerators as Catalysts for Equity Investments in Start-ups” (19/20). BSc in Management at ISCTE and Erasmus+ in Prague.",
+  "contact.kicker": "Next step",
   "contact.title": "Ready to take your product to market?",
-  "contact.p": "If you're a startup or scaleup founder and go-to-market is your next step, let's talk.",
+  "contact.p": "Tell me what stage your company is at and what's blocking your go-to-market. I reply personally.",
   "contact.cta": "Message me on LinkedIn →"
 };
 
@@ -58,7 +63,14 @@ if (saved === "en") apply("en");
 document.getElementById("y").textContent = new Date().getFullYear();
 
 const nav = document.querySelector(".nav");
-addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 10), { passive: true });
+const onScroll = () => nav.classList.toggle("scrolled", scrollY > 40);
+addEventListener("scroll", onScroll, { passive: true });
+onScroll();
 
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.1 });
-document.querySelectorAll(".stats, .services, .about, .field, .quote, .block, .contact").forEach(el => { el.classList.add("reveal"); io.observe(el); });
+document.querySelectorAll(".who, .how, .field, .about, .quote, .contact-grid").forEach(el => { el.classList.add("reveal"); io.observe(el); });
+
+// Custom events da Vercel: cliques nos botões de contacto
+document.querySelectorAll("a.btn, a.nav-cta").forEach(a => a.addEventListener("click", () => {
+  window.va && window.va("event", { name: "CTA Click", data: { cta: a.textContent.trim(), where: a.closest("section, header")?.id || a.closest("section, header")?.className || "" } });
+}));
